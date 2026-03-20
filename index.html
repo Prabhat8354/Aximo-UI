@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIMO | Design that Powers Marketing</title>
+    <meta name="description" content="Helping businesses grow with impactful and creative design solutions.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Canvas for background abstract animations / particle effect -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">AXIMO<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title text-reveal">Design that <span class="text-gradient">Powers</span> Marketing</h1>
+            <p class="hero-subtitle text-reveal delayed-1">Helping businesses grow with impactful and creative design solutions.</p>
+            <div class="hero-buttons button-reveal delayed-2">
+                <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-visual float-animation fade-in-delayed">
+            <div class="glass-card mockup-wrapper">
+                <img src="assets/hero_mockup.png" alt="AXIMO Design Mockup" id="hero-mockup-img" loading="lazy">
+                
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header reveal">
+            <h2 class="section-title">Our <span class="text-gradient">Services</span></h2>
+            <p class="section-desc">We deliver top-tier creative solutions designed to convert and impress.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal-staggered">
+                <div class="service-icon"><i class="icon-social"></i></div>
+                <h3>Social Media Design</h3>
+                <p>Engaging templates and graphics to boost your online presence.</p>
+                <div class="glow-hover"></div>
+            </div>
+            <div class="service-card reveal-staggered">
+                <div class="service-icon"><i class="icon-poster"></i></div>
+                <h3>Poster & Banner</h3>
+                <p>High-impact visuals for offline and online marketing campaigns.</p>
+                <div class="glow-hover"></div>
+            </div>
+            <div class="service-card reveal-staggered">
+                <div class="service-icon"><i class="icon-menu"></i></div>
+                <h3>Menu Design</h3>
+                <p>Appetizing, elegant menu layouts for modern restaurants.</p>
+                <div class="glow-hover"></div>
+            </div>
+            <div class="service-card reveal-staggered">
+                <div class="service-icon"><i class="icon-brochure"></i></div>
+                <h3>Brochure</h3>
+                <p>Professional informational layouts that tell your brand's story.</p>
+                <div class="glow-hover"></div>
+            </div>
+            <div class="service-card reveal-staggered">
+                <div class="service-icon"><i class="icon-logo"></i></div>
+                <h3>Logo Design</h3>
+                <p>Memorable and timeless logo marks tailored to your brand identity.</p>
+                <div class="glow-hover"></div>
+            </div>
+            <div class="service-card reveal-staggered">
+                <div class="service-icon"><i class="icon-brand"></i></div>
+                <h3>Branding</h3>
+                <p>Comprehensive brand aesthetics, from colors to typography to guidelines.</p>
+                <div class="glow-hover"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="section-header reveal">
+            <h2 class="section-title">Selected <span class="text-gradient">Works</span></h2>
+            <p class="section-desc">Explore our premium portfolio of successful design transformations.</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item reveal-staggered">
+                <img src="assets/portfolio_social.png" alt="Instagram Post Designs" loading="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Social Media Campaign</h3>
+                    <p>Digital Marketing</p>
+                    <a href="#" class="view-btn">View <i class="arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-item reveal-staggered">
+                <img src="assets/portfolio_menu.png" alt="Restaurant Menus" loading="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Gourmet Restaurant Menu</h3>
+                    <p>Print & Layout</p>
+                    <a href="#" class="view-btn">View <i class="arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-item reveal-staggered">
+                <img src="assets/portfolio_poster.png" alt="Marketing Posters" loading="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Event Posters</h3>
+                    <p>Marketing Materials</p>
+                    <a href="#" class="view-btn">View <i class="arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-item reveal-staggered">
+                <img src="assets/portfolio_branding.png" alt="Brand Transformation" loading="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Brand Identity Upgrade</h3>
+                    <p>Full Branding</p>
+                    <a href="#" class="view-btn">View <i class="arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features" id="features">
+        <div class="features-wrapper reveal">
+            <div class="features-content">
+                <h2 class="section-title">Why Choose <span class="text-gradient">AXIMO?</span></h2>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Creative & Innovative</h4>
+                            <p>Forward-thinking designs that stand out.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Lightning Fast</h4>
+                            <p>Quick turnaround times without compromising quality.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Affordable Excellence</h4>
+                            <p>High-end results that fit marketing budgets.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Marketing-Focused</h4>
+                            <p>Designs built strategically to increase conversions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta-section reveal">
+        <div class="cta-box glass-card">
+            <h2>Ready to grow your business with <span class="text-gradient">better design?</span></h2>
+            <p>Let's create something extraordinary together.</p>
+            <a href="contact.html" class="btn btn-primary btn-large btn-animated">
+                Get Your Design Now
+                <span class="btn-glow"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">AXIMO<span>.</span></a>
+                <p>Design that Powers Marketing.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Our Work</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">IN</a>
+                    <a href="#" class="social-icon">IG</a>
+                    <a href="#" class="social-icon">TW</a>
+                    <a href="#" class="social-icon">BE</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AXIMO Design Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
